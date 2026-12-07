@@ -333,6 +333,8 @@ label {
   background-color: #E43A12;
   font-weight: 500;
   font-size: 1rem;
+  min-width: 169px;
+  padding: 10px 20px;
   width: 169px;
   padding: 10px 0;
   text-decoration: none;
@@ -353,6 +355,20 @@ label {
   margin-top: -16px;
   margin-bottom: 16px;
   display: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.error-message.visible {
+  display: flex;
+}
+
+.error-message::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  background: url("../Assets/ErrorMsg.png") no-repeat center / contain;
 }
 
 .error-message--terms {

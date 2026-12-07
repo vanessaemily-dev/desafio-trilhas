@@ -2,6 +2,7 @@
 
 ## 1. Sobre o projeto
 
+Formulário de inscrição estático para o Programa Trilhas (Desafio 2: Formulário com Validação), construído com HTML, CSS e JavaScript puro, com máscaras de entrada e validação no cliente.
 Formulário de inscrição estático para o Programa Trilhas, construído com HTML, CSS e JavaScript puro, com máscaras de entrada e validação completa no cliente.
 
 ## 2. Estrutura de arquivos
@@ -14,6 +15,7 @@ Formulário de inscrição estático para o Programa Trilhas, construído com HT
 ├── Styles/
 │   └── index.css
 └── Assets/
+    ├── ErrorMsg.png
     ├── IconArrow.png
     ├── image.png
     └── image1.png
@@ -21,6 +23,11 @@ Formulário de inscrição estático para o Programa Trilhas, construído com HT
 
 ## 3. Como executar localmente
 
+Por ser um projeto 100% estático (sem dependências externas ou backend), basta abrir o arquivo `index.html` diretamente em qualquer navegador moderno (Chrome, Firefox, Edge ou Safari) ou utilizar uma extensão como o Live Server no VS Code.
+
+## 4. Funcionalidades e validações
+
+- **Validação customizada (`novalidate`)**: desativa os balões nativos do navegador e exibe mensagens específicas com ícone de alerta logo abaixo de cada campo, tanto ao sair do campo (`blur`) quanto no envio (`submit`).
 Por ser um projeto 100% estático (sem dependências externas ou backend), basta abrir o arquivo `index.html` diretamente em qualquer navegador moderno (Chrome, Firefox, Edge ou Safari) ou usar uma extensão como o Live Server no VS Code.
 
 ## 4. Funcionalidades e validações
